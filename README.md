@@ -18,12 +18,4 @@ No build step or package installation is required.
 - `script.js` – counters, service tabs, carousels, accordions, and mobile navigation
 - `assets/` – supplied design assets
 
-## Deployment
 
-You can import the GitHub repository into Vercel (Framework Preset: Other; Build Command: leave empty; Output Directory: `.`) or drag the project folder into Netlify Drop.
-
-## Before final submission
-
-- Replace any remaining placeholder `#contact` destinations with the official Inforisen URLs if provided.
-- Confirm the official login, registration, social profile, and contact URLs. These destinations were not included in the supplied project files, so the current calls-to-action use relevant on-page sections instead of invented external URLs.
-- Compare the deployed page against the original Figma file at desktop, tablet, and mobile widths. The supplied PDF is a single full-page export; editable Figma measurements and mobile frames were not included.
